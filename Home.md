@@ -58,4 +58,4 @@ Para utilizar as configurações de ambiente definidas é necessário primeirame
 -Virtual Box
 -NFS
 
-Uma vez instaladas as dependẽncias.
+Uma vez instaladas as dependências.
