@@ -25,8 +25,8 @@
 
 Padrão para novas funcionalidades:
 
-    Nome da branch indicando a funcionalidade a ser desenvolvida, com palavras em minúsculo separadas por underline.
-    Ex: game_mechanics;
+Nome da branch indicando a funcionalidade a ser desenvolvida, com palavras em minúsculo separadas por underline.
+Ex: game_mechanics;
 
 Padrão para correção de erros ou melhorias:
 
@@ -49,3 +49,13 @@ Padrão para correção de erros ou melhorias:
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Desta forma, por exemplo, caso uma issue esteja mapeando um bug relacionado à engine, deve adicionar à ela as tags "Bug" e "Engine".
 
+2 Ferramentas e ambientes de desenvolvimento
+
+Para utilizar as configurações de ambiente definidas é necessário primeiramente ter as seguintes dependências instaladas:
+-Ruby
+-Chake
+-Vagrant
+-Virtual Box
+-NFS
+
+Uma vez instaladas as dependẽncias.
