@@ -22,3 +22,32 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nos pontos de entrega definidos, será aberto um "Pull Request" da branch <i>devel</i> para a branch <i>master</i> do repositório oficial. Desta forma visa-se garantir a estabilidade da branch master do repositório oficial, que será utilizada para empacotamento do jogo.
 
+1.3 - Utilização das Branches
+
+       Sempre que um ou mais membros da equipe for começar a trabalhar no desenvolvimento de uma nova funcionalidade ,correção de erros ou melhorias no jogo, deve-se criar uma branch a partir da branch <i>devel</i>, com o padrão definido abaixo:
+
+Padrão para novas funcionalidades:
+
+    Nome da branch indicando a funcionalidade a ser desenvolvida, com palavras em minúsculo separadas por underline.
+    Ex: game_mechanics;
+
+Padrão para correção de erros ou melhorias:
+
+    Nome da branch com o formato "issue_x_nome_da_issue", onde 'x' indica o número da issue a que está relacionado o que será desenvolvido, essa issue já deve estar mapeada no repositório, e o restante do nome da branch será feito a partir de um breve resumo do nome da issue. 
+    Ex: issue_10_melhorar_privacidade;
+
+1.4 - Política de aprovação
+
+       Para que o "Pull Request" das funcionalidades seja devidamente aceito, esta deve estar devidamente testada e conforme os padrões de commit e estilo de código. Além disso, a build da Integração Contínua deve estar "passando" para tal funcionalidade.
+1.5 - Uso das Issues
+
+       Durante a segunda release, deverão ser utilizadas issues para mapear as demandas das Histórias de Usuário, de modo que cada issue deve ser identificada com labels que facilitem o seu mapeamento com as Histórias. Haverão labels para cada história desenvolvida, e além destas haverão as seguintes label padrão:
+
+    Bug;
+    Documentation;
+    Software configuration Management;
+    Extras;
+
+       Desta forma, por exemplo, caso uma issue esteja mapeando um bug relacionado à História Inserir Jogo, deve adicionar à ela as tags bug e Inserir Jogo.
+
+
