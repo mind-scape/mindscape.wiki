@@ -33,21 +33,21 @@ Padrão para novas funcionalidades:
 
 Padrão para correção de erros ou melhorias:
 
-    Nome da branch com o formato "issue_x_nome_da_issue", onde 'x' indica o número da issue a que está relacionado o que será desenvolvido, essa issue já deve estar mapeada no repositório, e o restante do nome da branch será feito a partir de um breve resumo do nome da issue. 
+    Nome da branch com o formato "issue_x_nome_da_issue", onde 'x' indica o número da issue a que está relacionado o que será desenvolvido, essa issue já deve estar mapeada no repositório. O restante do nome da branch será feito a partir de um breve resumo do nome da issue. 
     Ex: issue_10_melhorar_privacidade;
 
 1.4 - Política de aprovação
 
-       Para que o "Pull Request" das funcionalidades seja devidamente aceito, esta deve estar devidamente testada e conforme os padrões de commit e estilo de código. Além disso, a build da Integração Contínua deve estar "passando" para tal funcionalidade.
+       Para que o "Pull Request" das funcionalidades seja devidamente aceito, este deve estar devidamente revisado e conforme os padrões de commit e estilo de código definidos.
+
 1.5 - Uso das Issues
 
-       Durante a segunda release, deverão ser utilizadas issues para mapear as demandas das Histórias de Usuário, de modo que cada issue deve ser identificada com labels que facilitem o seu mapeamento com as Histórias. Haverão labels para cada história desenvolvida, e além destas haverão as seguintes label padrão:
+       Durante o desenvolvimento, deverão ser utilizadas issues para mapear as demandas e as funcionalidades, de modo que cada issue deve ser identificada com labels que facilitem o seu mapeamento com as tarefas e funcionalidades sendo desenvolvidas. Labels podem ser criadas de acordo com as necessidades de utilização. Além disso ,devem ser utilizadas as seguintes labels padrão:
 
-    Bug;
-    Documentation;
-    Software configuration Management;
-    Extras;
+    -Engine;
+    -Game;
+    -Bug;
+    -Extra;
+    -Enhancement;
 
-       Desta forma, por exemplo, caso uma issue esteja mapeando um bug relacionado à História Inserir Jogo, deve adicionar à ela as tags bug e Inserir Jogo.
-
-
+       Desta forma, por exemplo, caso uma issue esteja mapeando um bug relacionado à engine, deve adicionar à ela as tags "Bug" e "Engine".
