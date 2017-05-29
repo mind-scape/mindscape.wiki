@@ -58,4 +58,25 @@ Para utilizar as configurações de ambiente definidas é necessário primeirame
 -Virtual Box
 -NFS
 
-Uma vez instaladas as dependências.
+Uma vez instaladas as dependências, deve-se seguir os seguintes passos:
+```bash
+git clone https://github.com/mind-scape/mindscape.git
+cd mindscape
+vagrant up
+cd ..
+git clone https://github.com/mind-scape/development-environment.git
+cd development-environment
+rake preconfig
+rake clean
+rake converge
+```
+
+Para empacotar, siga as seguintes instruções
+```
+cd development-environment
+rake login:devenv
+cd /mnt
+git tag v0.0.1 #Ou outra versão com o mesmo padrão de escrita
+./control.sh package --distro redhat --tag v0.0.1 #Ou outra distro (debian)
+```
+
