@@ -52,31 +52,49 @@ Padrão para correção de erros ou melhorias:
 2 Ferramentas e ambientes de desenvolvimento
 
 Para utilizar as configurações de ambiente definidas é necessário primeiramente ter as seguintes dependências instaladas:
--Ruby
--Chake
--Vagrant
--Virtual Box
--NFS
+* Ruby  
+* Chake  
+* Vagrant  
+* Virtual Box  
+* NFS  
 
 Uma vez instaladas as dependências, deve-se seguir os seguintes passos:
 ```bash
+# Clone o código fonte do jogo
 git clone https://github.com/mind-scape/mindscape.git
 cd mindscape
+
+# Execute o Vagrantfile, subindo uma máquina virtual Cent OS 7
 vagrant up
+
+# Saia do diretório atual
 cd ..
+
+# Clone o repositório de configuração de ambiente
 git clone https://github.com/mind-scape/development-environment.git
 cd development-environment
+
+# Execute os cookbooks chef utilizando o chake
 rake preconfig
 rake clean
 rake converge
 ```
 
 Para empacotar, siga as seguintes instruções
-```
+```bash
+# Acesse o repositório de configuração de ambiente
 cd development-environment
+
+# Acesse a máquina virtual
 rake login:devenv
+
+# Acesse a pasta compartilhada via NFS onde se encontra o código fonte do jogo
 cd /mnt
+
+# Gere uma tag para a versão do software
 git tag v0.0.1 #Ou outra versão com o mesmo padrão de escrita
+
+# Execute o script de empacotamento
 ./control.sh package --distro redhat --tag v0.0.1 #Ou outra distro (debian)
 ```
 
